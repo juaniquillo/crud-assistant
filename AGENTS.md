@@ -1,6 +1,6 @@
 # AGENTS.md
 
-- **PHP Version**: `^8.3` (PHP 8.3+ required).
+- **PHP Version**: `^8.4` (PHP 8.4+ required).
 - **Testing**: Run `composer test` (PHPUnit).
 - **Static Analysis**: Run `composer analyse` (PHPStan).
 - **Code Style**: Run `composer format` (PHP-CS-Fixer).

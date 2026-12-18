@@ -123,13 +123,7 @@ trait IsDataContainer
      */
     public function contains(array $keys): bool
     {
-        foreach ($keys as $key) {
-            if (!\array_key_exists($key, $this->data)) {
-                return false;
-            }
-        }
-
-        return true;
+        return array_all($keys, fn ($key) => \array_key_exists($key, $this->data));
     }
 
     /**

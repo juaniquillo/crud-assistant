@@ -15,7 +15,7 @@ use Juaniquillo\CrudAssistant\Contracts\InputInterface;
 final class LabelValueAction extends Action implements ActionInterface
 {
     public function __construct(
-        private object $model,
+        private readonly object $model,
     ) {
     }
 

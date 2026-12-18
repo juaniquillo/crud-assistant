@@ -13,7 +13,7 @@ return (new Config())
     ->setRules([
         '@Symfony' => true,
         '@Symfony:risky' => true,
-        '@PHP71Migration' => true,
+        '@PHP8x4Migration' => true,
         'array_syntax' => ['syntax' => 'short'],
         'dir_constant' => true,
         'heredoc_to_nowdoc' => true,

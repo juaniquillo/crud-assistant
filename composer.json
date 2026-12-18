@@ -16,12 +16,13 @@
         }
     ],
     "require": {
-        "php": "^8.3"
+        "php": "^8.4"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.68",
         "phpstan/phpstan": "^2.1",
-        "phpunit/phpunit": "^12"
+        "phpunit/phpunit": "^12",
+        "rector/rector": "^2.9"
     },
     "autoload": {
         "psr-4": {
@@ -39,6 +40,7 @@
         "analyse": "vendor/bin/phpstan analyse",
         "format": "./vendor/bin/php-cs-fixer fix --config=.php-cs-fixer.php src tests",
         "format:check": "./vendor/bin/php-cs-fixer fix --config=.php-cs-fixer.php --dry-run --diff src tests",
+        "refactor": "vendor/bin/rector",
         "phpstan": "vendor/bin/phpstan --memory-limit=1G",
         "qa": [
             "@composer run analyse",

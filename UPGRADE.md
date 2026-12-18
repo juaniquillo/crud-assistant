@@ -1,3 +1,13 @@
+# Upgrade Guide — 0.3.x to 0.4.0
+
+This is a breaking release on the 0.x line. The only breaking change is
+the PHP requirement.
+
+## PHP and tooling floors
+
+- PHP: `^8.3` → `^8.4`
+- CI runs the matrix `['8.4', '8.5']`
+
 # Upgrade Guide — 0.2.x to 0.3.0
 
 This is a breaking release on the 0.x line (minor bump carries the

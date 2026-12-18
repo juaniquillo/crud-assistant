@@ -19,7 +19,7 @@ implementation code in `Actions`, so form changes land in one place.
 composer require juaniquillo/crud-assistant
 ```
 
-Requires PHP `^8.3`.
+Requires PHP `^8.4`.
 
 ## Use
 

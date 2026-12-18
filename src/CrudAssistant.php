@@ -10,7 +10,7 @@ use Juaniquillo\CrudAssistant\Contracts\InputInterface;
 /**
  * Crud Assistant Manager.
  */
-final class CrudAssistant
+final readonly class CrudAssistant
 {
     private InputCollectionInterface $collection;
 
@@ -24,7 +24,7 @@ final class CrudAssistant
     /** @param array<int|string, InputInterface> $inputs */
     public static function make(array $inputs = [], ?string $name = null, ?string $label = null, ?InputCollectionInterface $collection = null): InputCollectionInterface
     {
-        return (new self($inputs, $name, $label, $collection))->getCollection();
+        return new self($inputs, $name, $label, $collection)->getCollection();
     }
 
     public function getCollection(): InputCollectionInterface
