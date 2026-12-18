@@ -122,11 +122,7 @@ abstract class Input implements InputInterface
 
     public function getAttribute(string $name): mixed
     {
-        if (isset($this->attributes[$name])) {
-            return $this->attributes[$name];
-        }
-
-        return null;
+        return $this->attributes[$name] ?? null;
     }
 
     /** @return array<string, int|string> */
@@ -181,11 +177,7 @@ abstract class Input implements InputInterface
 
     public function getRecipe(string $recipe): ?RecipeInterface
     {
-        if (isset($this->recipes[$recipe])) {
-            return $this->recipes[$recipe];
-        }
-
-        return null;
+        return $this->recipes[$recipe] ?? null;
     }
 
     /** @return array<int|string, RecipeInterface> */

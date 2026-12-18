@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.4.0
+
+Breaking release on the 0.x line.
+
+**Breaking:**
+
+- Requirements: PHP `^8.4` (dropped PHP 8.3 support).
+- CI matrix runs PHP `8.4`/`8.5`.
+
+**Tooling:**
+
+- Added Rector (`rector.php`, `composer refactor`) for automated refactoring.
+- PHP-CS-Fixer targets `@PHP8x4Migration`.
+- PHPStan analyzes against PHP `8.4`.
+
 ## 0.3.0
 
 Breaking release on the 0.x line. Full list with before/after code in [UPGRADE.md](UPGRADE.md).

@@ -9,8 +9,8 @@ use Juaniquillo\CrudAssistant\Contracts\ModifierInterface;
 class BooleanModifier implements ModifierInterface
 {
     public function __construct(
-        private string $trueLabel = 'Yes',
-        private string $falseLabel = 'No',
+        private readonly string $trueLabel = 'Yes',
+        private readonly string $falseLabel = 'No',
     ) {
     }
 

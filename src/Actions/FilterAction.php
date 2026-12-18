@@ -21,7 +21,7 @@ final class FilterAction extends Action implements ActionInterface
     protected bool $controlsRecursion = true;
 
     /** @param array<int|string, mixed> $data */
-    public function __construct(private array $data = [])
+    public function __construct(private readonly array $data = [])
     {
         $this->output = new FilterContainer();
     }

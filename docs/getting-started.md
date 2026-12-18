@@ -6,7 +6,7 @@
 composer require juaniquillo/crud-assistant
 ```
 
-Requires PHP `^8.3`.
+Requires PHP `^8.4`.
 
 ## The idea
 
